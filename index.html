@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 P5.js 포트폴리오</title>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            margin-bottom: 40px;
+        }
+        
+        /* 섹션 스타일 */
+        .section {
+            background: white;
+            max-width: 1300px;
+            margin: 0 auto 50px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .section-title {
+            font-size: 1.5em;
+            color: #444;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* 그리드 레이아웃: 작품을 나란히 배치 */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        /* 개별 작품 카드 스타일 */
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 600px; /* 캔버스 크기에 맞춰 조절 */
+        }
+        .card-header {
+            background: #f8f9fa;
+            padding: 10px;
+            font-weight: bold;
+            color: #555;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        /* iframe: 실제 작품을 불러오는 창 */
+        iframe {
+            width: 600px;
+            height: 400px;
+            border: none;
+            display: block;
+        }
+
+        /* 모바일 대응 */
+        @media (max-width: 1250px) {
+            .gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎨 나의 코딩 아트 포트폴리오</h1>
+    <p>P5.js를 활용한 창작물 모음입니다.</p>
+
+    <!-- 섹션 1: 추상화 프로젝트 (과제 1, 4) -->
+    <div class="section">
+        <div class="section-title">✨ 추상화 프로젝트 (Abstract Arts)</div>
+        <div class="gallery">
+            <!-- 과제 1: 정적 추상화 -->
+            <div class="card">
+                <div class="card-header">과제 #1: 추상화 (Static)</div>
+                <!-- hw1 폴더의 index.html을 불러옵니다 -->
+                <iframe src="hw1/index.html" title="과제1"></iframe>
+            </div>
+
+            <!-- 과제 4: 동적 추상화 (심화) -->
+            <div class="card">
+                <div class="card-header">과제 #4: 움직이는 추상화 (Animated)</div>
+                <!-- hw4 폴더의 index.html을 불러옵니다 -->
+                <iframe src="hw4/index.html" title="과제4"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- 섹션 2: 캐리커처 프로젝트 (과제 2, 3) -->
+    <div class="section">
+        <div class="section-title">😊 캐리커처 프로젝트 (Caricature)</div>
+        <div class="gallery">
+            <!-- 과제 2: 정적 캐리커처 -->
+            <div class="card">
+                <div class="card-header">과제 #2: 나의 캐리커처 (Static)</div>
+                <!-- hw2 폴더의 index.html을 불러옵니다 -->
+                <iframe src="hw2/index.html" title="과제2"></iframe>
+            </div>
+
+            <!-- 과제 3: 동적 캐리커처 (인터랙션) -->
+            <div class="card">
+                <div class="card-header">과제 #3: 반응하는 캐리커처 (Interactive)</div>
+                <!-- hw3 폴더의 index.html을 불러옵니다 -->
+                <iframe src="hw3/index.html" title="과제3"></iframe>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
